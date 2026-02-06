@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<title>정상어학원 광진분원 - 학부모 후기</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700;900&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Noto Sans KR',sans-serif;background:#555;display:flex;justify-content:center;padding:20px}
+
+.page{width:210mm;height:297mm;position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 85% 15%,rgba(46,204,113,0.08) 0%,transparent 40%),
+    radial-gradient(circle at 12% 70%,rgba(26,188,156,0.06) 0%,transparent 35%),
+    radial-gradient(circle at 50% 90%,rgba(39,174,96,0.05) 0%,transparent 30%),
+    linear-gradient(165deg,#f8fcf9 0%,#f2f9f4 40%,#eef7f0 100%)}
+
+/* === HERO === */
+.hero{background:linear-gradient(135deg,#2ecc71 0%,#27ae60 50%,#1abc9c 100%);
+  padding:5mm 8mm 4.5mm;position:relative;overflow:hidden;text-align:center}
+.hero::before{content:'';position:absolute;top:-15mm;right:-8mm;width:50mm;height:50mm;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,0.2),transparent 60%)}
+.hero::after{content:'';position:absolute;bottom:-10mm;left:15mm;width:40mm;height:40mm;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,0.12),transparent 60%)}
+.hero-c{position:relative;z-index:2}
+.hero .tag{display:inline-block;background:rgba(255,255,255,0.25);color:#fff;font-size:5pt;font-weight:600;
+  padding:0.6mm 3mm;border-radius:1.5mm;letter-spacing:2px;margin-bottom:1.5mm;border:0.1mm solid rgba(255,255,255,0.4)}
+.hero h1{font-size:15pt;font-weight:900;color:#fff;line-height:1.2;text-shadow:0 1px 3px rgba(0,80,40,0.15)}
+.hero h1 em{font-style:normal;color:#fff}
+.hero-line{width:18mm;height:0.25mm;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.6),transparent);margin:1.5mm auto}
+.hero .sub{font-size:5.5pt;color:rgba(255,255,255,0.9);font-weight:400;letter-spacing:0.5px}
+
+/* === MAIN === */
+.main{padding:3mm 5mm 2mm;display:flex;flex-direction:column;gap:2mm;position:relative;z-index:1}
+
+/* Section Label */
+.sec{display:flex;align-items:center;gap:2mm;padding:0.5mm 1mm}
+.sec .dot{width:3mm;height:3mm;border-radius:50%;flex-shrink:0}
+.sec .dot.ig{background:#E1306C }
+.sec .dot.nv{background:#03C75A}
+.sec span{font-size:7pt;font-weight:700;color:#555}
+
+/* Cards Row */
+.cards{display:flex;gap:2.5mm}
+
+/* === IG CARD === */
+.ic{background:#fff;border-radius:2.5mm;overflow:hidden;
+  box-shadow:0 1mm 4mm rgba(50,30,20,0.06),0 0.3mm 1mm rgba(50,30,20,0.03);
+  flex:1;display:flex;flex-direction:column}
+.ic.dk{background:#111}
+.ic .top{display:flex;align-items:center;padding:2mm 2.5mm;gap:1.5mm}
+.ic .ring{width:5.5mm;height:5.5mm;border-radius:50%;padding:0.3mm;flex-shrink:0}
+.ic .ring .inner{width:100%;height:100%;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:3.5pt;font-weight:800}
+.ic .uname{font-size:6pt;font-weight:600;color:#262626}
+.ic .usub{font-size:4.5pt;color:#8e8e8e}
+.ic .more{margin-left:auto;color:#8e8e8e;font-size:6pt;letter-spacing:1.5px}
+.ic.dk .uname{color:#fafafa}.ic.dk .usub{color:#666}.ic.dk .more{color:#666}
+
+.ic .acts{display:flex;align-items:center;padding:1mm 2.5mm;gap:2mm}
+.ic .acts svg{width:3mm;height:3mm;flex-shrink:0}
+.ic .acts svg path{stroke:#262626;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ic.dk .acts svg path{stroke:#fafafa}
+.ic .acts .sp{flex:1}
+
+.ic .likes{padding:0.3mm 2.5mm 0.5mm;font-size:6pt;font-weight:600;color:#262626}
+.ic.dk .likes{color:#fafafa}
+.ic .cap{padding:0.5mm 2.5mm;font-size:8pt;line-height:1.55;color:#262626;word-break:keep-all;flex:1;overflow:hidden}
+.ic.dk .cap{color:#ddd}
+.ic .cap b{font-weight:700}.ic.dk .cap b{color:#fff}
+.ic .cap .ht{color:#00376b;font-size:6.5pt;display:block;margin-top:1mm}
+.ic.dk .cap .ht{color:#6bb5ff}
+.ic .tm{padding:1mm 2.5mm 2mm;font-size:4.5pt;color:#8e8e8e}
+.ic.dk .tm{color:#555}
+
+/* === BLOG CARD === */
+.bc{background:#fff;border-radius:2.5mm;overflow:hidden;
+  box-shadow:0 1mm 4mm rgba(50,30,20,0.06),0 0.3mm 1mm rgba(50,30,20,0.03);
+  flex:1;display:flex;flex-direction:column}
+.bc .nbar{background:#03C75A;padding:1.5mm 3mm;display:flex;align-items:center;justify-content:space-between}
+.bc .nbar .blog{color:#fff;font-size:7pt;font-weight:700;letter-spacing:-0.3px}
+.bc .nbar .ndots{display:flex;gap:1mm}
+.bc .nbar .ndots i{display:block;width:1.2mm;height:1.2mm;border-radius:50%;background:rgba(255,255,255,0.5)}
+.bc .bbody{padding:3mm 3.5mm;flex:1;display:flex;flex-direction:column;overflow:hidden}
+.bc .bcat{color:#03C75A;font-size:5pt;font-weight:700;margin-bottom:1mm}
+.bc .btitle{font-size:8pt;font-weight:700;color:#222;line-height:1.25;margin-bottom:1.2mm}
+.bc .bmeta{display:flex;align-items:center;gap:1.5mm;font-size:4.5pt;color:#999;margin-bottom:2mm;padding-bottom:1.2mm;border-bottom:0.06mm solid #eee}
+.bc .bav{width:4mm;height:4mm;border-radius:50%;background:#e5e7eb;border:0.1mm solid #ddd;flex-shrink:0}
+.bc .bp{font-size:6.5pt;line-height:1.5;color:#555;margin-bottom:1mm;word-break:keep-all}
+.bc .bhl{background:linear-gradient(transparent 55%,rgba(3,199,90,0.12) 55%);font-weight:600;color:#333}
+.bc .bh{font-size:7pt;font-weight:700;color:#333;margin:1.2mm 0 0.5mm;display:flex;align-items:center;gap:1.2mm}
+.bc .bh i{display:block;width:1.5mm;height:1.5mm;border-radius:50%;flex-shrink:0}
+.bc .bul{list-style:none;padding:0;margin:0.5mm 0 1.2mm}
+.bc .bul li{font-size:6pt;line-height:1.45;color:#555;padding:0.2mm 0 0.2mm 3mm;position:relative}
+.bc .bul li::before{content:'';position:absolute;left:0.5mm;top:2.2mm;width:1mm;height:1mm;border-radius:50%;background:#ccc}
+.bc .btags{display:flex;flex-wrap:wrap;gap:1.2mm;margin-top:auto;padding-top:1.5mm}
+.bc .btags i{font-style:normal;font-size:5pt;color:#888;background:#f5f6f8;padding:0.5mm 2mm;border-radius:0.6mm}
+
+/* === KEYWORD GRID === */
+.kw-row{display:grid;grid-template-columns:repeat(4,1fr);gap:2mm;padding:3mm 6mm 2mm}
+.kp{font-size:5.5pt;font-weight:600;color:#1e8449;text-align:center;
+  background:linear-gradient(145deg,rgba(255,255,255,0.95),rgba(240,255,245,0.6));
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  border-radius:3mm;padding:1.5mm 2mm;
+  border-top:0.2mm solid rgba(255,255,255,0.98);border-left:0.15mm solid rgba(255,255,255,0.8);
+  border-bottom:0.1mm solid rgba(46,204,113,0.2);border-right:0.1mm solid rgba(46,204,113,0.2);
+  box-shadow:0 1mm 3mm rgba(39,174,96,0.08),inset 0 0.5mm 0.5mm rgba(255,255,255,0.7);
+  white-space:nowrap}
+
+/* Footer */
+.foot{text-align:center;padding:3mm 0 2mm;margin-top:-17px}
+.foot .brand{font-weight:800;color:#27ae60;font-size:9pt}
+.foot .addr{font-size:5.5pt;color:#666;margin-top:0.8mm}
+
+@media print{
+  html,body{width:210mm;height:297mm;margin:0;padding:0;background:#fff !important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .page{box-shadow:none;margin:0;width:210mm;height:297mm}
+}
+@page{size:A4;margin:0}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-c">
+      <div class="tag">REAL REVIEWS</div>
+      <h1><em>정상어학원</em> 광진분원</h1>
+      <div class="hero-line"></div>
+      <p class="sub">재원생 학부모님들의 생생한 후기를 소개합니다</p>
+    </div>
+  </div>
+
+  <div class="main">
+
+    <!-- IG Section -->
+    <div class="sec"><div class="dot ig"></div><span>인스타그램 후기</span></div>
+
+    <div class="cards" style="height:122mm">
+
+      <!-- IG CARD 1: youngmi519 -->
+      <div class="ic">
+        <div class="top">
+          <div class="ring" style="background:linear-gradient(135deg,#f09433,#dc2743,#bc1888)"><div class="inner" style="background:#fde8ee;color:#c2185b">YM</div></div>
+          <div><div class="uname">youngmi519</div><div class="usub">정상어학원 광진분원</div></div>
+          <div class="more">···</div>
+        </div>
+        <div class="acts">
+          <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg>
+          <div class="sp"></div>
+          <svg viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+        </div>
+        <div class="likes">좋아요 124개</div>
+        <div class="cap">도윤이가 초등학교 입학을 하면서 동네 학원을 들어가게 되었다. 파닉스랑 문법 등 공부하면서 저학년 시기를 보냈는데 고학년이 된 4학년때 동네 학원의 한계를 느꼈다. 어느순간 아이 진도가 머물러있고 영어가 어렵다, 재미없다, 가기싫다는 말을 듣고는 다른 학원을 알아봐야겠다고 생각했다.<br><br>정상에 가서 설명을 들으니 여기는 자연스럽게 공부하면서 놀이식 게임도 하고 아이들 수준에 맞게 수업을 하고, 영어 원서 수업도 하면서 영어글밥도 올려주는 <b>체계적인 수업</b>을 하고 있었다.<br><br>내가 여기 학원을 선택할때 제일 마음에 들었던 점은 원서 수업이었고, 아이가 원서책을 읽을때 깜짝 놀랐다. <b>만족도는 최상이다.</b><span class="ht">#광진정상어학원 #광장동영어학원 #구의동영어학원</span></div>
+        <div class="tm">5일 전</div>
+      </div>
+
+      <!-- IG CARD 2: dark mode -->
+      <div class="ic dk">
+        <div class="top">
+          <div class="ring" style="background:linear-gradient(135deg,#36D1DC,#5B86E5)"><div class="inner" style="background:#1a2a3a;color:#7ab4e8">★</div></div>
+          <div><div class="uname">재원생 학부모</div><div class="usub">정상어학원 광진분원</div></div>
+          <div class="more">···</div>
+        </div>
+        <div class="acts">
+          <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg>
+          <div class="sp"></div>
+          <svg viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+        </div>
+        <div class="likes">좋아요 28개</div>
+        <div class="cap"><b>선택한 학원은 정상어학원!</b><br><br>스토리북을 읽고, 요약하고, 써보고, 말해보고 다양한 방식으로 꼼꼼하게 학습하는 방식이라 좋더라구요. 같은 책을 정말 외울 정도로 읽고 녹음하고 읽어보는걸 반복하면서 다양하게 배울 수 있어서 좋아요!<br><br>선생님이 약한 부분을 정확히 잡아서 꼼꼼하게 채워주셔서 좋더라구요! 부족한 부분은 채우고 잘하는 부분은 더 잘하게 연습!<br><br><b>영어 실력이 더 탄탄해지는게 보여서 좋아요.</b> 자기가 쓴 문장을 발표해서 제출하는 숙제가 있어서 찍어봤어요 ㅎ 영상으로도 발전하는 실력을 꾸준하게 남겨서 체크해요! 재미있게 잘 다니고 있네요<span class="ht">#정상어학원 #영어실력향상 #스토리북학습</span></div>
+        <div class="tm">2주 전</div>
+      </div>
+
+      <!-- IG CARD 3: juha0602 -->
+      <div class="ic">
+        <div class="top">
+          <div class="ring" style="background:linear-gradient(135deg,#F7971E,#FFD200)"><div class="inner" style="background:#fef3e0;color:#e65100">JH</div></div>
+          <div><div class="uname">juha0602</div><div class="usub">정상어학원 광진분원</div></div>
+          <div class="more">···</div>
+        </div>
+        <div class="acts">
+          <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg>
+          <div class="sp"></div>
+          <svg viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+        </div>
+        <div class="likes">좋아요 35개</div>
+        <div class="cap">25년 1월 도윤이가 4학년이 되고 다니기 시작한 정상어학원이 벌써 1년이 되었다. 8살부터 파닉스 공부를 했고 그후 학습지 도움을 받아 3학년까지 학원없이 공부를 했는데 어려워지고 제자리걸음을 하게되었다.<br><br>내가 중요하게 생각했던 점은 영어로 수업을 해주고 배움속에서 자연스럽게 영어가 아웃풋이 나올수 있는곳. 영어동화책으로 스토리를 배우면서 접해볼수 있는곳을 찾고 있었는데 여기 수업방식이 딱 맞아서 바로 선택!!<br><br>정상어학원은 <b>담임제</b>라 선생님께서 도윤이를 지속적으로 관리하고 소통하는것도 큰 장점. <b>진급시험 100점</b>을 받고 전체 벌브킹도 했다&#128077;<br><br>지난 1년동안 작문도 해보고 동영상평가도 찍고 선생님과 피드백속에서 진짜 많은 발전이 있었다. <b>이만큼 성장이 1년안에 이루어졌단거에서 너무 놀랍고</b> 학원에 감사하다<span class="ht">#정상어학원 #광진정상 #초등영어 #CHESS후기</span></div>
+        <div class="tm">3일 전</div>
+      </div>
+
+    </div>
+
+    <!-- Blog Section -->
+    <div class="sec"><div class="dot nv"></div><span>블로그 후기</span></div>
+
+    <div class="cards" style="height:95mm">
+
+      <!-- BLOG CARD 1: CHESS -->
+      <div class="bc">
+        <div class="nbar"><span class="blog">blog</span><div class="ndots"><i></i><i></i><i></i></div></div>
+        <div class="bbody">
+          <div class="bcat">교육·학문</div>
+          <div class="btitle">정상어학원 광진분원 CHESS, 우리 아이가 좋아하는 이유</div>
+          <div class="bmeta"><div class="bav"></div>재원생 학부모 · 2025.01</div>
+          <p class="bp">여러 곳을 알아보며 고민했는데, 결국 선택한 곳이 바로 <span class="bhl">정상어학원 광진분원 CHESS 과정</span>이었어요. 지금은 "잘 선택했다"는 생각이 들 만큼 만족하며 다니고 있습니다.</p>
+          <div class="bh"><i style="background:#03C75A"></i>CHESS 프로그램</div>
+          <p class="bp">CHESS는 단순히 영어를 배우는 과정이 아니라, <span class="bhl">읽기·쓰기·말하기·듣기</span>를 균형 있게 키우는 종합 영어 프로그램이에요.</p>
+          <ul class="bul"><li>스토리 기반 학습으로 몰입도 UP</li><li>자연스러운 문장 패턴 익히기</li><li>발표·토론 활동 / 프로젝트형 과제</li></ul>
+          <div class="bh"><i style="background:#2196F3"></i>우리 아이의 변화</div>
+          <p class="bp">처음에는 영어에 큰 흥미가 없었는데 CHESS를 다니면서 <span class="bhl">자신감이 눈에 띄게 생겼어요.</span> 영어 문장을 스스로 만들어보려 하고, 수업에서 배운 표현을 집에서도 써봐요.</p>
+          <div class="bh"><i style="background:#FF9800"></i>광진분원 분위기</div>
+          <p class="bp">선생님들이 아이 한 명 한 명을 잘 챙겨주시고, 수업 후 피드백도 꼼꼼하게 주셔서 학부모 입장에서 신뢰가 갔어요.</p>
+          <div class="btags"><i>#광진정상어학원</i><i>#초등영어학원추천</i><i>#초등영어</i><i>#CHESS
+</i></div>
+        </div>
+      </div>
+
+      <!-- BLOG CARD 2: 참여형 -->
+      <div class="bc">
+        <div class="nbar"><span class="blog">blog</span><div class="ndots"><i></i><i></i><i></i></div></div>
+        <div class="bbody">
+          <div class="bcat">교육·학문</div>
+          <div class="btitle">광진정상어학원 몇 년째 다녀본 솔직 후기</div>
+          <div class="bmeta"><div class="bav"></div>재원생 학부모 · 2025.01</div>
+          <p class="bp">대형 학원답게 <span class="bhl">오프라인과 온라인을 병행하는 구조</span>로 촘촘하게 짜여져 있어서 학원 수업에 전적으로 의지할 수 있겠더라고요.</p>
+          <p class="bp">영어는 노출도 중요하지만 <span class="bhl">영어에 대한 아이의 관심과 흥미</span>가 실력을 쌓는데 결정적이라고 생각해요. 아이가 부담감 없이 적응해서 오래 다닐 수 있으면 좋겠다는 바람이 있었어요.</p>
+          <div class="bh"><i style="background:#FF9800"></i>참여형 수업이 인상적</div>
+          <p class="bp">수업 중에 아이들이 함께 목소리를 맞춰 발표하고, 개인별 과제로 영상도 찍어 업로드하는 활동이 있더라고요. <span class="bhl">참여형 액티비티가 다양하게 구성</span>되어 있어요.</p>
+          <div class="bh"><i style="background:#2196F3"></i>학습 구조와 관리</div>
+          <p class="bp">오프라인 수업에서 배운 내용을 온라인에서도 복습할 수 있는 구조라 학습이 끊기지 않아요. 선생님들이 맞춤형으로 지도해주시는 부분도 마음에 들었어요.</p>
+          <div class="btags"><i>#광진정상어학원</i><i>#광장동영어학원</i><i>#광장도초등영어</i><i>#광장동중등영어</i></div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Keywords Grid -->
+    <div class="kw-row">
+      <div class="kp">수준별 맞춤 수업</div>
+      <div class="kp">담임제 꼼꼼 관리</div>
+      <div class="kp">온·오프라인 병행 복습</div>
+      <div class="kp">발표·토론 활동</div>
+      <div class="kp">1년만에 놀라운 성장</div>
+      <div class="kp">원서 읽기로 영어글밥 UP</div>
+      <div class="kp">작문 실력 향상</div>
+      <div class="kp">자신있는 스피킹</div>
+      
+    </div>
+
+    <div class="foot">
+      <div class="brand">정상어학원 광진분원</div>
+      <div class="addr">재원생 학부모님들의 실제 후기입니다</div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
